@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>homePage</title>
+    <link rel="stylesheet" href="{% static 'myapp/bootstrap/css/min.css' %}">
+    <script src="{% static 'myapp/bootstrap/js/min.js' %}"></script>
+    <script src="{% static 'myapp/bootstrap/js/bundle.min.js' %}"></script>
+</head>
+<body>
+{% include 'myapp/header.html' %}
+
+<div class="container"></div>
+
+
+{% include 'myapp/footer.html' %}
+
+</body>
+</html>
