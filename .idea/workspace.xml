@@ -5,17 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b0c901d2-2083-45dc-ad52-c801771db789" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/myapp/static/myapp/bootstrap/css/min.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myapp/static/myapp/bootstrap/js/bundle.min.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myapp/static/myapp/bootstrap/js/min.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myapp/templates/myapp/food_recipe.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myapp/templates/myapp/footer.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myapp/templates/myapp/header.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/myapp/templates/myapp/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/my_favorite_foods/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/my_favorite_foods/settings.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/myapp/templates/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/myapp/views.py" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/views.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/templates/myapp/food_recipe.html" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/templates/myapp/food_recipe.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/templates/myapp/footer.html" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/templates/myapp/footer.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/templates/myapp/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/templates/myapp/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -119,7 +112,8 @@
       <option name="presentableId" value="Default" />
       <updated>1754144841442</updated>
       <workItem from="1754144843880" duration="7939000" />
-      <workItem from="1754220027265" duration="6713000" />
+      <workItem from="1754220027265" duration="7653000" />
+      <workItem from="1754316793048" duration="2056000" />
     </task>
     <servers />
   </component>
