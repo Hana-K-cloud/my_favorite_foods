@@ -8,6 +8,7 @@
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/myapp/templates/myapp/food_recipe.html" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/templates/myapp/food_recipe.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/myapp/templates/myapp/footer.html" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/templates/myapp/footer.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/myapp/templates/myapp/header.html" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/templates/myapp/header.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/myapp/templates/myapp/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/myapp/templates/myapp/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -113,7 +114,8 @@
       <updated>1754144841442</updated>
       <workItem from="1754144843880" duration="7939000" />
       <workItem from="1754220027265" duration="7653000" />
-      <workItem from="1754316793048" duration="2056000" />
+      <workItem from="1754316793048" duration="2466000" />
+      <workItem from="1754358377139" duration="7229000" />
     </task>
     <servers />
   </component>

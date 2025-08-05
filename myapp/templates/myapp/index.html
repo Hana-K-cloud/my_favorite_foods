@@ -5,103 +5,216 @@
     <meta charset="UTF-8">
     <title>homePage</title>
     <link rel="stylesheet" href="{% static 'myapp/bootstrap/css/min.css' %}">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <script src="{% static 'myapp/bootstrap/js/min.js' %}"></script>
     <script src="{% static 'myapp/bootstrap/js/bundle.min.js' %}"></script>
+
     <style>
-        .carousel-item {
-            padding: 15px 0;
+        .card {
+            min-width: 250px;
+            border-radius: 15px;
+            margin-right: 1rem;
         }
 
         .card img {
-            height: 180px;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+            height: 200px;
             object-fit: cover;
-            border-radius: 20px 20px 0 0;
         }
 
-        .card {
-            border-radius: 20px;
-            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
-            margin: 0 8px;
+        .scrolling-wrapper {
+            overflow-x: auto;
+            display: flex;
+            flex-wrap: nowrap;
+            padding-bottom: 1rem;
         }
 
-        .carousel-control-prev, .carousel-control-next {
-            width: 5%;
+        .scrolling-wrapper::-webkit-scrollbar {
+            height: 8px;
+        }
+
+        .scrolling-wrapper::-webkit-scrollbar-thumb {
+            background: #ccc;
+            border-radius: 10px;
         }
     </style>
 </head>
 <body>
 {% include 'myapp/header.html' %}
 
-{#the carosel#}
-<div class="container mt-4">
-    <div id="cardCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="false">
-        <div class="carousel-inner">
-            <!-- First Slide -->
-            <div class="carousel-item active">
-                <div class="row justify-content-center">
-                    <!-- Card 1 -->
-                    <div class="col-md-4">
-                        <div class="card">
-                            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" class="card-img-top"
-                                 alt="Leaf">
-                            <div class="card-body">
-                                <h4 class="card-title">Design</h4>
-                                <p class="card-text">
-                                    Mobirise is an easy website builder. Just drop site elements to your page, add
-                                    content and style it to look the way you like.
-                                </p>
-                                <a href="#" class="btn btn-success w-100">Start Now</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Card 2 -->
-                    <div class="col-md-4">
-                        <div class="card">
-                            <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308" class="card-img-top"
-                                 alt="Bottles">
-                            <div class="card-body">
-                                <h4 class="card-title">Design</h4>
-                                <p class="card-text">
-                                    Mobirise is an easy website builder. Just drop site elements to your page, add
-                                    content and style it to look the way you like.
-                                </p>
-                                <a href="#" class="btn btn-success w-100">Start Now</a>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Card 3 -->
-                    <div class="col-md-4">
-                        <div class="card">
-                            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9" class="card-img-top"
-                                 alt="Teddy Bear">
-                            <div class="card-body">
-                                <h4 class="card-title">Design</h4>
-                                <p class="card-text">
-                                    Mobirise is an easy website builder. Just drop site elements to your page, add
-                                    content and style it to look the way you like.
-                                </p>
-                                <a href="#" class="btn btn-success w-100">Start Now</a>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
-                <!-- ADD MORE SLIDES BELOW THIS AS NEEDED, following the same structure -->
+<!--first category-->
+<div class="container mt-5">
+    <h4 class="mb-4">Our Designs</h4>
+    <div class="scrolling-wrapper">
+        <!-- Card 1 -->
+        <div class="card shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Image+1" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Design</h5>
+                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
+                <a href="#" class="btn btn-success">Start Now</a>
             </div>
-            <!-- Carousel Controls -->
-            <button class="carousel-control-prev" type="button" data-bs-target="#cardCarousel" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon bg-dark rounded-circle" aria-hidden="true"></span>
-                <span class="visually-hidden">Previous</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#cardCarousel" data-bs-slide="next">
-                <span class="carousel-control-next-icon bg-dark rounded-circle" aria-hidden="true"></span>
-                <span class="visually-hidden">Next</span>
-            </button>
         </div>
+
+        <!-- Card 2 -->
+        <div class="card shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Image+2" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Design</h5>
+                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
+                <a href="#" class="btn btn-success">Start Now</a>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Image+3" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Design</h5>
+                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
+                <a href="#" class="btn btn-success">Start Now</a>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Image+4" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Design</h5>
+                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
+                <a href="#" class="btn btn-success">Start Now</a>
+            </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="card shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Image+4" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Design</h5>
+                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
+                <a href="#" class="btn btn-success">Start Now</a>
+            </div>
+        </div>
+
     </div>
+</div>
+
+<!--second category-->
+<div class="container mt-5">
+    <h4 class="mb-4">Our Designs</h4>
+    <div class="scrolling-wrapper">
+        <!-- Card 1 -->
+        <div class="card shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Image+1" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Design</h5>
+                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
+                <a href="#" class="btn btn-success">Start Now</a>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Image+2" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Design</h5>
+                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
+                <a href="#" class="btn btn-success">Start Now</a>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Image+3" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Design</h5>
+                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
+                <a href="#" class="btn btn-success">Start Now</a>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Image+4" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Design</h5>
+                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
+                <a href="#" class="btn btn-success">Start Now</a>
+            </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="card shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Image+4" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Design</h5>
+                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
+                <a href="#" class="btn btn-success">Start Now</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!--third category-->
+<div class="container mt-5">
+    <h4 class="mb-4">Our Designs</h4>
+    <div class="scrolling-wrapper">
+        <!-- Card 1 -->
+        <div class="card shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Image+1" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Design</h5>
+                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
+                <a href="#" class="btn btn-success">Start Now</a>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Image+2" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Design</h5>
+                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
+                <a href="#" class="btn btn-success">Start Now</a>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Image+3" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Design</h5>
+                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
+                <a href="#" class="btn btn-success">Start Now</a>
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Image+4" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Design</h5>
+                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
+                <a href="#" class="btn btn-success">Start Now</a>
+            </div>
+        </div>
+        <!-- Card 5 -->
+        <div class="card shadow-sm">
+            <img src="https://via.placeholder.com/300x200?text=Image+4" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Design</h5>
+                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
+                <a href="#" class="btn btn-success">Start Now</a>
+            </div>
+        </div>
+
+    </div>
+</div>
 
 
+<div>
     {% include 'myapp/footer.html' %}
+</div>
 
 
 </body>
