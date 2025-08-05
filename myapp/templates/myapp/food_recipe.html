@@ -1,10 +1,95 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <title>homePage</title>
+    <link rel="stylesheet" href="{% static 'myapp/bootstrap/css/min.css' %}">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <script src="{% static 'myapp/bootstrap/js/min.js' %}"></script>
+    <script src="{% static 'myapp/bootstrap/js/bundle.min.js' %}"></script>
+
+    <style>
+        .card {
+            min-width: 250px;
+            border-radius: 15px;
+            margin-right: 1rem;
+        }
+
+        .card img {
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .scrolling-wrapper {
+            overflow-x: auto;
+            display: flex;
+            flex-wrap: nowrap;
+            padding-bottom: 1rem;
+        }
+
+        .scrolling-wrapper::-webkit-scrollbar {
+            height: 8px;
+        }
+
+        .scrolling-wrapper::-webkit-scrollbar-thumb {
+            background: #ccc;
+            border-radius: 10px;
+        }
+    </style>
 </head>
 <body>
+{% include 'myapp/header.html' %}
+<div class="container-fluid">
+    <h3>food name</h3>
+    <hr class="col-4 bg-secondary border-2 border-top border-secondary"/>
+</div>
+
+<div class="container-fluid">
+    <div>
+        <img src="{% static 'myapp/images/hotchocolate.jpg' %}" class="rounded"
+             alt="food name image">
+    </div>
+    <div class="row">
+        <h3 class="mt-4">ingredients</h3>
+        <hr class="col-4 bg-secondary border-2 border-top border-secondary"/>
+    </div>
+    <div class="row col-8">
+        <table class="table table-borderless">
+            <thead>
+            <tr>
+                <th>Ingredient</th>
+                <th>Amount</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>first ingredient</td>
+                <td>first amount</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+    <div class="row">
+        <h3 class="mt-4">recipe</h3>
+        <hr class="col-4 bg-secondary border-2 border-top border-secondary"/>
+    </div>
+    <div>
+        <pre>
+            step 1
+            Heat the milk, cocoa, sugar and chocolate in a small pan over a medium heat until steaming and the chocolate
+            has melted. Whisk to dissolve the cocoa.
+            step 2
+            Pour into a mug, then add the cream to float on top. Grate over a little more chocolate to serve.
+        </pre>
+    </div>
+
+
+</div>
+
+{% include 'myapp/footer.html' %}
 
 </body>
 </html>
