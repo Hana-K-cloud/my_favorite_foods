@@ -13,7 +13,4 @@ class FoodAdmin(admin.ModelAdmin):
 admin.site.register(Food,FoodAdmin)
 
 
-class IngredientAdmin(admin.ModelAdmin):
-    list_display = ('name','food', 'amt')
 
-admin.site.register(Ingredient,IngredientAdmin)

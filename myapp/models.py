@@ -1,4 +1,5 @@
 from django.db import models
+from django_mysql.models import ListCharField
 from django.utils.safestring import mark_safe
 
 
@@ -18,8 +19,14 @@ class Category(models.Model):
 class Food(models.Model):
     category = models.ForeignKey(Category, on_delete=models.PROTECT)
     name = models.CharField(max_length=100)
+    description = models.TextField(default='')
+    ingredients = ListCharField(
+        base_field=models.CharField(max_length=100),
+        max_length=(20 * 100),
+        default='',
+    )
     recipe = models.TextField()
-    image = models.ImageField(upload_to='images/')
+    image = models.ImageField(upload_to='images/',null=True, blank=True)
 
     def __str__(self):
         return self.name
@@ -29,15 +36,3 @@ class Food(models.Model):
 
     class Meta:
         verbose_name_plural = 'Foods'
-
-
-class Ingredient(models.Model):
-    food = models.ForeignKey(Food, on_delete=models.PROTECT)
-    name = models.CharField(max_length=100)
-    amt = models.CharField(max_length=100)
-
-    def __str__(self):
-        return self.name
-
-    class Meta:
-        verbose_name_plural = 'Ingredients'

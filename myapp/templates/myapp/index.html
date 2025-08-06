@@ -45,175 +45,72 @@
 
 <!--first category-->
 <div class="container mt-5">
-    <h4 class="mb-4">Our Designs</h4>
+    <h4 class="mb-4">Hot and cold drinks</h4>
+    <hr class="col-4 bg-secondary border-2 border-top border-secondary"/>
     <div class="scrolling-wrapper">
-        <!-- Card 1 -->
-        <div class="card shadow-sm">
-            <img src="https://via.placeholder.com/300x200?text=Image+1" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="card-title">Design</h5>
-                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
-                <a href="{% url 'food_recipe' %}" class="btn btn-success">Start Now</a>
-            </div>
-        </div>
-
-        <!-- Card 2 -->
-        <div class="card shadow-sm">
-            <img src="https://via.placeholder.com/300x200?text=Image+2" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="card-title">Design</h5>
-                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
-                <a href="#" class="btn btn-success">Start Now</a>
-            </div>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="card shadow-sm">
-            <img src="https://via.placeholder.com/300x200?text=Image+3" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="card-title">Design</h5>
-                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
-                <a href="#" class="btn btn-success">Start Now</a>
-            </div>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="card shadow-sm">
-            <img src="https://via.placeholder.com/300x200?text=Image+4" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="card-title">Design</h5>
-                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
-                <a href="#" class="btn btn-success">Start Now</a>
-            </div>
-        </div>
-        <!-- Card 5 -->
-        <div class="card shadow-sm">
-            <img src="https://via.placeholder.com/300x200?text=Image+4" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="card-title">Design</h5>
-                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
-                <a href="#" class="btn btn-success">Start Now</a>
-            </div>
-        </div>
-
+        {% for food in foods %}
+            {% if food.category_id is 1 %}
+                <!-- Card 1 -->
+                <div class="card shadow-sm">
+                    <img src="{{ food.image.url }}" class="card-img-top" alt="{{ food.name }}_image">
+                    <div class="card-body">
+                        <h5 class="card-title">{{ food.name }}</h5>
+                        <p class="card-text">{{ food.description }}</p>
+                        <a href="{% url 'food_recipe' %}" class="btn btn-success">check the recipe</a>
+                    </div>
+                </div>
+            {% endif %}
+        {% endfor %}
     </div>
 </div>
 
 <!--second category-->
 <div class="container mt-5">
-    <h4 class="mb-4">Our Designs</h4>
+    <h4 class="mb-4">meals</h4>
+    <hr class="col-4 bg-secondary border-2 border-top border-secondary"/>
     <div class="scrolling-wrapper">
-        <!-- Card 1 -->
-        <div class="card shadow-sm">
-            <img src="https://via.placeholder.com/300x200?text=Image+1" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="card-title">Design</h5>
-                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
-                <a href="#" class="btn btn-success">Start Now</a>
-            </div>
-        </div>
-
-        <!-- Card 2 -->
-        <div class="card shadow-sm">
-            <img src="https://via.placeholder.com/300x200?text=Image+2" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="card-title">Design</h5>
-                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
-                <a href="#" class="btn btn-success">Start Now</a>
-            </div>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="card shadow-sm">
-            <img src="https://via.placeholder.com/300x200?text=Image+3" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="card-title">Design</h5>
-                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
-                <a href="#" class="btn btn-success">Start Now</a>
-            </div>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="card shadow-sm">
-            <img src="https://via.placeholder.com/300x200?text=Image+4" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="card-title">Design</h5>
-                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
-                <a href="#" class="btn btn-success">Start Now</a>
-            </div>
-        </div>
-        <!-- Card 5 -->
-        <div class="card shadow-sm">
-            <img src="https://via.placeholder.com/300x200?text=Image+4" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="card-title">Design</h5>
-                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
-                <a href="#" class="btn btn-success">Start Now</a>
-            </div>
-        </div>
-
+        {% for food in foods %}
+            {% if food.category_id is 2 %}
+                <!-- Card 1 -->
+                <div class="card shadow-sm">
+                    <img src="/images/{{ food.image }}" class="card-img-top" alt="{{ food.name }}image">
+                    <div class="card-body">
+                        <h5 class="card-title">{{ food.name }}</h5>
+                        <p class="card-text">{{ food.description }}</p>
+                        <a href="{% url 'food_recipe' %}" class="btn btn-success">check the recipe</a>
+                    </div>
+                </div>
+            {% endif %}
+        {% endfor %}
     </div>
 </div>
 
 <!--third category-->
 <div class="container mt-5">
-    <h4 class="mb-4">Our Designs</h4>
+    <h4 class="mb-4">dessert and sweets</h4>
+    <hr class="col-4 bg-secondary border-2 border-top border-secondary"/>
     <div class="scrolling-wrapper">
         <!-- Card 1 -->
-        <div class="card shadow-sm">
-            <img src="https://via.placeholder.com/300x200?text=Image+1" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="card-title">Design</h5>
-                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
-                <a href="#" class="btn btn-success">Start Now</a>
-            </div>
+        <div class="scrolling-wrapper">
+            {% for food in foods %}
+                {% if food.category_id is 3 %}
+                    <!-- Card 1 -->
+                    <div class="card shadow-sm">
+                        <img src="/images/{{ food.image }}" class="card-img-top" alt="{{ food.name }}image">
+                        <div class="card-body">
+                            <h5 class="card-title">{{ food.name }}</h5>
+                            <p class="card-text">{{ food.description }}</p>
+                            <a href="{% url 'food_recipe' %}" class="btn btn-success">check the recipe</a>
+                        </div>
+                    </div>
+                {% endif %}
+            {% endfor %}
         </div>
-
-        <!-- Card 2 -->
-        <div class="card shadow-sm">
-            <img src="https://via.placeholder.com/300x200?text=Image+2" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="card-title">Design</h5>
-                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
-                <a href="#" class="btn btn-success">Start Now</a>
-            </div>
-        </div>
-
-        <!-- Card 3 -->
-        <div class="card shadow-sm">
-            <img src="https://via.placeholder.com/300x200?text=Image+3" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="card-title">Design</h5>
-                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
-                <a href="#" class="btn btn-success">Start Now</a>
-            </div>
-        </div>
-
-        <!-- Card 4 -->
-        <div class="card shadow-sm">
-            <img src="https://via.placeholder.com/300x200?text=Image+4" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="card-title">Design</h5>
-                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
-                <a href="#" class="btn btn-success">Start Now</a>
-            </div>
-        </div>
-        <!-- Card 5 -->
-        <div class="card shadow-sm">
-            <img src="https://via.placeholder.com/300x200?text=Image+4" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h5 class="card-title">Design</h5>
-                <p class="card-text">Mobirise is an easy website builder. Just drop site elements to your page...</p>
-                <a href="#" class="btn btn-success">Start Now</a>
-            </div>
-        </div>
-
     </div>
 </div>
 
 
 {% include 'myapp/footer.html' %}
-
 
 
 </body>
