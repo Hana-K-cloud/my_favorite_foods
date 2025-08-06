@@ -5,5 +5,5 @@ from myapp import views
 
 urlpatterns = [
     path('', views.home, name='home'),
-    path('food_recipe', views.food_recipe, name='food_recipe')
+    path('food_recipe/<int:id>', views.food_recipe, name='food_recipe')
 ]

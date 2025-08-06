@@ -1,5 +1,5 @@
 from django.db import models
-from django_mysql.models import ListCharField
+from django_mysql.models import ListCharField, ListTextField
 from django.utils.safestring import mark_safe
 
 
@@ -20,7 +20,7 @@ class Food(models.Model):
     category = models.ForeignKey(Category, on_delete=models.PROTECT)
     name = models.CharField(max_length=100)
     description = models.TextField(default='')
-    ingredients = ListCharField(
+    ingredients = ListTextField(
         base_field=models.CharField(max_length=100),
         max_length=(20 * 100),
         default='',

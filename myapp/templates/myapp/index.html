@@ -56,7 +56,7 @@
                     <div class="card-body">
                         <h5 class="card-title">{{ food.name }}</h5>
                         <p class="card-text">{{ food.description }}</p>
-                        <a href="{% url 'food_recipe' %}" class="btn btn-success">check the recipe</a>
+                        <a href="food_recipe/{{ food.id }}" class="btn btn-success">check the recipe</a>
                     </div>
                 </div>
             {% endif %}
@@ -73,11 +73,11 @@
             {% if food.category_id is 2 %}
                 <!-- Card 1 -->
                 <div class="card shadow-sm">
-                    <img src="/images/{{ food.image }}" class="card-img-top" alt="{{ food.name }}image">
+                    <img src="{{ food.image.url }}" class="card-img-top" alt="{{ food.name }}image">
                     <div class="card-body">
                         <h5 class="card-title">{{ food.name }}</h5>
                         <p class="card-text">{{ food.description }}</p>
-                        <a href="{% url 'food_recipe' %}" class="btn btn-success">check the recipe</a>
+                        <a href="food_recipe/{{ food.id }}" class="btn btn-success">check the recipe</a>
                     </div>
                 </div>
             {% endif %}
@@ -96,11 +96,11 @@
                 {% if food.category_id is 3 %}
                     <!-- Card 1 -->
                     <div class="card shadow-sm">
-                        <img src="/images/{{ food.image }}" class="card-img-top" alt="{{ food.name }}image">
+                        <img src="{{ food.image.url }}" class="card-img-top" alt="{{ food.name }}image">
                         <div class="card-body">
                             <h5 class="card-title">{{ food.name }}</h5>
                             <p class="card-text">{{ food.description }}</p>
-                            <a href="{% url 'food_recipe' %}" class="btn btn-success">check the recipe</a>
+                        <a href="food_recipe/{{ food.id }}" class="btn btn-success">check the recipe</a>
                         </div>
                     </div>
                 {% endif %}

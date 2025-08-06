@@ -38,18 +38,22 @@
             background: #ccc;
             border-radius: 10px;
         }
+
+        ul.a {
+            list-style-type: circle;
+        }
     </style>
 </head>
 <body>
 {% include 'myapp/header.html' %}
 <div class="container-fluid">
-    <h3>food name</h3>
+    <h3>{{ food.name }}</h3>
     <hr class="col-4 bg-secondary border-2 border-top border-secondary"/>
 </div>
 
-<div class="container-fluid">
+<div class="container">
     <div>
-        <img src="{% static 'myapp/images/hotchocolate.jpg' %}" class="rounded"
+        <img src="{{ food.image.url }}" class="rounded"
              alt="food name image">
     </div>
     <div class="row">
@@ -57,20 +61,11 @@
         <hr class="col-4 bg-secondary border-2 border-top border-secondary"/>
     </div>
     <div class="row col-8">
-        <table class="table table-borderless">
-            <thead>
-            <tr>
-                <th>Ingredient</th>
-                <th>Amount</th>
-            </tr>
-            </thead>
-            <tbody>
-            <tr>
-                <td>first ingredient</td>
-                <td>first amount</td>
-            </tr>
-            </tbody>
-        </table>
+        <ul class="a ms-3">
+            {% for ingredient in food.ingredients %}
+                <li>{{ ingredient }}</li>
+            {% endfor %}
+        </ul>
     </div>
     <div class="row">
         <h3 class="mt-4">recipe</h3>
@@ -78,11 +73,7 @@
     </div>
     <div>
         <pre>
-            step 1
-            Heat the milk, cocoa, sugar and chocolate in a small pan over a medium heat until steaming and the chocolate
-            has melted. Whisk to dissolve the cocoa.
-            step 2
-            Pour into a mug, then add the cream to float on top. Grate over a little more chocolate to serve.
+           {{ food.recipe }}
         </pre>
     </div>
 

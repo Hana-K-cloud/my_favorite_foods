@@ -9,5 +9,6 @@ def home(request):
     return render(request, 'myapp/index.html', {'foods':foods,'categories':categories,})
 
 
-def food_recipe(request):
-    return render(request, 'myapp/food_recipe.html')
+def food_recipe(request,id):
+    food=models.Food.objects.get(id=id)
+    return render(request, 'myapp/food_recipe.html', {'food':food})
